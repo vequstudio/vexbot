@@ -1,0 +1,32 @@
+{
+  "name": "vexbot",
+  "description": "Discord.js bot with slash commands and AFK notifications",
+  "version": "1.0.3",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "discord",
+    "discord.js",
+    "bot"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.18.0",
+    "@napi-rs/canvas": "^1.2.1",
+    "adhan": "^4.4.6",
+    "ascii-table": "^0.0.9",
+    "discord.js": "^14.29.0",
+    "dotenv": "^16.6.1",
+    "ffmpeg-static": "^5.2.0",
+    "libsodium-wrappers": "^0.7.15",
+    "mongoose": "^9.13.6",
+    "opusscript": "^0.0.8"
+  }
+}
